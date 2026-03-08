@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bowing_moc"
+version = "0.1.0"
+description = "MOC with CSG for fuel bowing"
+authors = [{name="Alessandro Persico"}]
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

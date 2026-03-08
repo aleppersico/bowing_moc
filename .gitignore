@@ -1,0 +1,35 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual envs (usually don't commit)
+.venv/
+.env/
+.conda/
+# (conda env is elsewhere, but keep this anyway)
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# SLURM / HPC logs
+slurm-*.out
+*.log
+
+# NFS ghost files
+.nfs*
+
+# Your simulation outputs (customize!)
+*.out
+*.sum
+*.h5
+statepoint.*
+full_hzp.*
